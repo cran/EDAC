@@ -1,0 +1,9 @@
+export(EDAC)
+import(EEEA)
+import(TSP)
+importFrom("igraph", "graph_from_adjacency_matrix", "V", "V<-", "E", "E<-",
+           "mst", "strength", "degree", "bfs", "vcount")
+importFrom("dplyr", "mutate", "arrange", "desc", "bind_rows", "select",
+           "inner_join", "%>%")
+importFrom("stats", "cor", "pnorm", "qnorm", "quantile", "rnorm", "runif")
+importFrom("utils", "tail")

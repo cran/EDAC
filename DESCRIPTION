@@ -1,0 +1,51 @@
+Package: EDAC
+Type: Package
+Title: Estimation of Distribution Algorithms with Copulas
+Version: 0.1.0
+Authors@R: c(person(given="Rogelio", family="Salinas Gutiérrez", role = c("aut", "cre", "cph"),
+                    email = "rogelio.salinas@edu.uaa.mx", comment = c(ORCID = "0000-0002-1669-4460")),
+                    person(given="Byron Axel", family="Morales Gutiérrez", role = c("aut", "cph"),
+                    email = "al347107@edu.uaa.mx", comment = c(ORCID = "0009-0006-3446-3830")),
+                    person(given="Jhon Daniel", family="Aguilar Payares", role = c("aut", "cph"),
+                    email = "al604586@edu.uaa.mx", comment = c(ORCID = "0009-0009-6509-4486")),
+                    person(given="Juan Alberto", family="Dávila del Alto", role = c("aut", "cph"),
+                    email = "al281477@edu.uaa.mx", comment = c(ORCID = "0009-0007-2798-6251")),
+                    person(given="Jonathan Michell", family="Jauregui Carranza", role = c("aut", "cph"),
+                    email = "al226846@edu.uaa.mx", comment = c(ORCID = "0009-0005-2688-8065")),
+                    person(given="Hiram Efraim", family="Macias Ruelas", role = c("aut", "cph"),
+                    email = "al315982@edu.uaa.mx", comment = c(ORCID = "0009-0009-3847-159X")),
+                    person(given="María Fernanda", family="Nieto Guerrero", role = c("aut", "cph"),
+                    email = "al243497@edu.uaa.mx", comment = c(ORCID = "0009-0000-1738-1733")),
+                    person(given="Manuel Alonso", family="Segoviano Baltazar", role = c("aut", "cph"),
+                    email = "al350803@edu.uaa.mx", comment = c(ORCID = "0009-0007-1494-7472")),
+                    person(given="Pedro Abraham", family="Montoya Calzada", role = c("aut", "cph"),
+                    comment = c(ORCID = "0009-0002-3497-210X"))
+                    )
+Description: Implements Copula Estimation of Distribution Algorithms (EDAC) using bivariate Gaussian copulas with chain and tree graphical models for continuous optimization. The implemented algorithm is described in Salinas-Gutierrez and Hernández-Aguirre (2009) <doi:10.1007/978-3-642-05258-3_58>.
+License: GPL-3
+Encoding: UTF-8
+Imports: EEEA, TSP, igraph, dplyr
+Config/roxygen2/version: 8.1.1
+NeedsCompilation: no
+Packaged: 2026-11-27 18:48:13 UTC; rogel
+Author: Rogelio Salinas Gutiérrez [aut, cre, cph] (ORCID:
+    <https://orcid.org/0000-0002-1669-4460>),
+  Byron Axel Morales Gutiérrez [aut, cph] (ORCID:
+    <https://orcid.org/0009-0006-3446-3830>),
+  Jhon Daniel Aguilar Payares [aut, cph] (ORCID:
+    <https://orcid.org/0009-0009-6509-4486>),
+  Juan Alberto Dávila del Alto [aut, cph] (ORCID:
+    <https://orcid.org/0009-0007-2798-6251>),
+  Jonathan Michell Jauregui Carranza [aut, cph] (ORCID:
+    <https://orcid.org/0009-0005-2688-8065>),
+  Hiram Efraim Macias Ruelas [aut, cph] (ORCID:
+    <https://orcid.org/0009-0009-3847-159X>),
+  María Fernanda Nieto Guerrero [aut, cph] (ORCID:
+    <https://orcid.org/0009-0000-1738-1733>),
+  Manuel Alonso Segoviano Baltazar [aut, cph] (ORCID:
+    <https://orcid.org/0009-0007-1494-7472>),
+  Pedro Abraham Montoya Calzada [aut, cph] (ORCID:
+    <https://orcid.org/0009-0002-3497-210X>)
+Maintainer: Rogelio Salinas Gutiérrez <rogelio.salinas@edu.uaa.mx>
+Repository: CRAN
+Date/Publication: 2026-12-22 19:20:17 UTC

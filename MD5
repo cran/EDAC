@@ -1,0 +1,11 @@
+b965b2b7563ce479e9ce4d0afb3968e0 *DESCRIPTION
+4fb654e0e28d7a3e3601daf8dec126f0 *NAMESPACE
+45cae83c9b6e034e329b313a1b7903aa *R/EDAC.R
+c3f01aed9fd6e989a3ad13ea4d337b4f *R/MI.R
+6aca2e112c71c2637157b17aa7ec0626 *R/chain_model.R
+748dc3c074e1387be6be83cc880d5cc0 *R/globals.R
+47e711d95713808ba1662854a1027e16 *R/heuristic.R
+58c9af3c6cba6b177fe92cb67c3a62ec *R/sim_U.R
+b2b2d079c8fb30660e0c4c23a4ee20c0 *R/tree_model.R
+6af8e7644a2c366a25339b1923c9a048 *build/partial.rdb
+8de945de02d73b02cfcec9dd35765259 *man/EDAC.Rd
